@@ -2,6 +2,7 @@ x = [5, 6, 2, 9, 3, 8, 4, 2]
 
 stack = []
 
+
 # push
 stack.append('A')
 stack.append('B')
